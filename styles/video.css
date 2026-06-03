@@ -44,9 +44,19 @@
         column-gap:16px;
         row-gap: 40px;
       }
-      @media(max-width:600){
+      @media(max-width:750){
         .video-grid{
           grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (min-width:751) and (max-width:999px){
+                .video-grid{
+          grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+      }
+      @media(max-width:1000px){
+        .video-grid{
+          grid-template-columns: 1fr 1fr 1fr 1fr;
         }
       }
       .video-time{
